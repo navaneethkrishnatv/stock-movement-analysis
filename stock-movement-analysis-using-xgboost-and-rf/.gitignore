@@ -1,0 +1,6 @@
+stock-trend-analysis-nasdaq/**/*.csv
+stock-trend-analysis-nasdaq/**/*.pkl
+config.yml
+PrepareData/*.csv
+env
+PrepareData/data_management/archive/credentials_bigquery.json
